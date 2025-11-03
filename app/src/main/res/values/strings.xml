@@ -1,0 +1,55 @@
+<resources>
+<string name="app_name">EduOptimaOlap</string>
+
+    <!-- Auth -->
+    <string name="login">Iniciar Sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">Confirmar Contraseña</string>
+    <string name="full_name">Nombre Completo</string>
+    <string name="welcome">Bienvenido a EduOptima</string>
+    <string name="education_system">Sistema de Gestión Educativa</string>
+
+    <!-- Navigation -->
+    <string name="dashboard">Dashboard</string>
+    <string name="students">Estudiantes</string>
+    <string name="enrollments">Matrículas</string>
+    <string name="grades">Notas</string>
+    <string name="logout">Cerrar Sesión</string>
+
+    <!-- Common -->
+    <string name="loading">Cargando…</string>
+    <string name="error">Error</string>
+    <string name="retry">Reintentar</string>
+    <string name="search">Buscar…</string>
+    <string name="no_data">No hay datos disponibles</string>
+    <string name="try_again">Intentar nuevamente</string>
+
+    <!-- Dashboard -->
+    <string name="total_students">Total Estudiantes</string>
+    <string name="total_enrollments">Total Matrículas</string>
+    <string name="average_grade">Promedio General</string>
+    <string name="upcoming_events">Eventos Próximos</string>
+    <string name="enrollments_by_month">Matrículas por Mes</string>
+    <string name="performance_by_grade">Rendimiento por Grado</string>
+    <string name="grades_evolution">Evolución de Notas</string>
+
+    <!-- Students -->
+    <string name="student_management">Gestión de Estudiantes</string>
+    <string name="search_student">Buscar estudiante…</string>
+    <string name="no_students_found">No se encontraron estudiantes</string>
+    <string name="student_code">Código Estudiante</string>
+
+    <!-- Enrollments -->
+    <string name="enrollment_management">Gestión de Matrículas</string>
+    <string name="financial_summary">Resumen Financiero</string>
+    <string name="total_income">Ingresos Totales</string>
+
+    <!-- Grades -->
+    <string name="grades_management">Gestión de Notas</string>
+    <string name="academic_performance">Rendimiento Académico</string>
+    <string name="general_average">Promedio General</string>
+    <string name="approved">Aprobados</string>
+    <string name="failed">Reprobados</string>
+</resources>
